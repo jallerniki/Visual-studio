@@ -1,0 +1,6 @@
+{
+  "name": "LightDesign Studio",
+  "description": "A light-mode interface design tool inspired by Figma. Create frames, shapes, and text, nest elements to build buttons, and add interactive links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
